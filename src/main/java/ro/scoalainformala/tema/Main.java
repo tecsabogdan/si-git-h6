@@ -1,14 +1,13 @@
 package ro.scoalainformala.tema;
 
-
 public class Main {
     public static void main(String[] args) {
 
-        System.out.printf("Hello and welcome!");
+        Calculator calc = new Calculator();
 
-        for (int i = 1; i <= 5; i++) {
+        String expression = "10 cm + 1 m - 10 mm";
+        double result = calc.calculate(expression, "mm");
 
-            System.out.println("i = " + i);
-        }
+        System.out.println(expression + " = " + (long) result + " mm");
     }
 }
